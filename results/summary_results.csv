@@ -1,0 +1,9 @@
+Task,Dataset,Model,Main metrics
+Regression,Appliances,Linear Regression,"RMSE=91.09, R2=0.171"
+Regression,Bike Sharing,Linear Regression,"RMSE=136.85, R2=0.409"
+Classification,Appliances,Logistic Regression,"Acc=0.760, Prec=0.732, Rec=0.747"
+Classification,Bike Sharing,Logistic Regression,"Acc=0.796, Prec=0.789, Rec=0.807"
+Classification,Appliances,Decision Tree,"Acc=0.787, Prec=0.713, Rec=0.892"
+Classification,Bike Sharing,Decision Tree,"Acc=0.866, Prec=0.815, Rec=0.945"
+Clustering,Appliances,K-Means (K=3),Silhouette=0.236
+Clustering,Bike Sharing,K-Means (K=4),Silhouette=0.254

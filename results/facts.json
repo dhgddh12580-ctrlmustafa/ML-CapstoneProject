@@ -1,0 +1,36 @@
+{
+  "appliances_shape_raw": [
+    19735,
+    29
+  ],
+  "bike_shape_raw": [
+    17379,
+    17
+  ],
+  "appliances_n_features": 28,
+  "bike_n_features_encoded": 31,
+  "missing_total": 0,
+  "duplicates_total": 0,
+  "skew_appliances": 3.3863672147430623,
+  "skew_bike": 1.2774116037490573,
+  "target_outliers_pct_appliances": 10.833544464149988,
+  "target_outliers_pct_bike": 2.905805857644283,
+  "top_corr_appliances": {
+    "hour": 0.2167915884902386,
+    "lights": 0.1972775602062424,
+    "RH_out": -0.15228238090915153,
+    "T2": 0.12007328289803465,
+    "T6": 0.11763768942238377
+  },
+  "top_corr_bike": {
+    "temp": 0.4047722757786578,
+    "atemp": 0.4009293041266357,
+    "hr": 0.39407149778294204,
+    "hum": -0.32291074082456017,
+    "yr": 0.2504948988596485
+  },
+  "appliances_mean": 96.67595642259944,
+  "bike_mean": 185.00747986191024,
+  "median_appliances": 60.0,
+  "median_bike": 142.0
+}
